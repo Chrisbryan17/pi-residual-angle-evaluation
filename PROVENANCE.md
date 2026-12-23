@@ -1,0 +1,2 @@
+# Provenance
+Original research archive file pi_defect_benchmark_full.csv, SHA256 b8d0ef228f700711a2dee0c92f0ef57888ac95b94a72ac2cd8010c568765acfb, copied byte-for-byte. The original executable benchmark was not recovered. Source, tests and explanation in this release are newly authored demonstrative implementations; they must not be described as the historical implementation. No external dataset or third-party implementation is included.
